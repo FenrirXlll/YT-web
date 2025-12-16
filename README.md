@@ -13,7 +13,7 @@ Este proyecto es un reproductor de YouTube simple basado en HTML, CSS y JavaScri
 1.  Clona este repositorio:
 
     ```bash
-    git clone <URL_DEL_REPOSITORIO>
+    git clone https://github.com/FenrirXlll/YT-web.git
     ```
 2.  Abre el archivo `index.html` en un navegador Chrome.
 
@@ -28,8 +28,8 @@ Este proyecto es un reproductor de YouTube simple basado en HTML, CSS y JavaScri
 
 ## Créditos
 
-Este proyecto fue creado por [Tu Nombre].
+Este proyecto fue creado por Lux-21 | ACTECH RFM
 
 ## Licencia
 
-Este proyecto está bajo la licencia [Tipo de Licencia].
+Este proyecto está bajo la licencia ©2025.
